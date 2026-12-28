@@ -21,7 +21,7 @@
 - 作者：Qing Mi、Yufan Han、Guoxiang Jiang。
 - 单位：北京工业大学。
 - Yufan Han 与 Guoxiang Jiang 为同等贡献，Qing Mi 为通讯作者。
-- 文稿尚未发表；相关技术已形成中国发明专利申请，并已公开，详见[相关专利申请](#相关专利申请)。
+- 文稿尚未发表；相关技术已形成中国发明专利申请并已公开：[查看专利公开记录（CN121029230A）](https://eureka.patsnap.com/patent/CN121029230A)。
 
 [阅读研究文稿](paper/sabcs.pdf) · [BibTeX](paper/citation.bib)
 
